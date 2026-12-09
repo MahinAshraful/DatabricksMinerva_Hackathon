@@ -1,0 +1,8 @@
+command: ["streamlit", "run", "app.py"]
+env:
+  - name: SWARM_MODEL
+    valueFrom: serving-endpoint
+  - name: ORCH_MODEL
+    valueFrom: orch-endpoint
+  - name: SWARM_POOL
+    value: "databricks-qwen3-next-80b-a3b-instruct,databricks-meta-llama-3-3-70b-instruct,databricks-llama-4-maverick"

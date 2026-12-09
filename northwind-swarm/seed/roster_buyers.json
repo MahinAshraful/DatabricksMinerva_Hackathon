@@ -1,0 +1,3299 @@
+[
+ {
+  "agent_id": "B001",
+  "archetype_id": "A01",
+  "seed_lead_id": "L1571292",
+  "weight": 0.01277,
+  "profile": {
+   "age": 48,
+   "gender": "F",
+   "state": "WA",
+   "income_band": "<$100K",
+   "home": "Renter",
+   "kids": 1.0,
+   "marital": "S",
+   "orders": 2,
+   "lifetime_spend_index": 78.0,
+   "products_bought": [
+    "Focus+ Liquid Drops 150mg"
+   ],
+   "ever_subscribed": true,
+   "tiktok_orders": 0,
+   "first_order": "2026-10-17",
+   "days_since_last_order": 24,
+   "days_on_list": 52,
+   "emails_received_12mo": 15,
+   "emails_opened_12mo": 4,
+   "emails_clicked_12mo": 0,
+   "site_browsing_events": 7,
+   "interests": [
+    "air_travel_frequent_propensity",
+    "vacation_beach_propensity",
+    "air_travel_highend_propensity"
+   ]
+  }
+ },
+ {
+  "agent_id": "B002",
+  "archetype_id": "A01",
+  "seed_lead_id": "L1567189",
+  "weight": 0.01277,
+  "profile": {
+   "age": 44,
+   "gender": "F",
+   "state": "WA",
+   "income_band": "<$100K",
+   "home": "Home Owner",
+   "kids": 2.0,
+   "marital": "M",
+   "orders": 2,
+   "lifetime_spend_index": 195.0,
+   "products_bought": [
+    "Cellular Energy Complex"
+   ],
+   "ever_subscribed": true,
+   "tiktok_orders": 0,
+   "first_order": "2026-10-23",
+   "days_since_last_order": 15,
+   "days_on_list": 46,
+   "emails_received_12mo": 10,
+   "emails_opened_12mo": 2,
+   "emails_clicked_12mo": 0,
+   "site_browsing_events": 10,
+   "interests": [
+    "soccer_interest",
+    "womens_home_living_affinity",
+    "sports_general_interest_exp",
+    "air_travel_frequent_propensity"
+   ]
+  }
+ },
+ {
+  "agent_id": "B003",
+  "archetype_id": "A02",
+  "seed_lead_id": "L1564177",
+  "weight": 0.00991,
+  "profile": {
+   "age": null,
+   "gender": null,
+   "state": "Pennsylvania",
+   "income_band": null,
+   "home": null,
+   "kids": null,
+   "marital": null,
+   "orders": 5,
+   "lifetime_spend_index": 450.0,
+   "products_bought": [
+    "Cold-Pressed Botanical Oil",
+    "Focus+ Liquid Drops 150mg",
+    "Focus+ Capsules 150mg"
+   ],
+   "ever_subscribed": true,
+   "tiktok_orders": 0,
+   "first_order": "2026-07-02",
+   "days_since_last_order": 60,
+   "days_on_list": 159,
+   "emails_received_12mo": 14,
+   "emails_opened_12mo": 1,
+   "emails_clicked_12mo": 1,
+   "site_browsing_events": 23,
+   "interests": []
+  }
+ },
+ {
+  "agent_id": "B004",
+  "archetype_id": "A02",
+  "seed_lead_id": "L1585701",
+  "weight": 0.00991,
+  "profile": {
+   "age": 64,
+   "gender": "M",
+   "state": "FL",
+   "income_band": "<$100K",
+   "home": "Home Owner",
+   "kids": 1.0,
+   "marital": "M",
+   "orders": 2,
+   "lifetime_spend_index": 74.0,
+   "products_bought": [
+    "Focus+ Capsules 150mg"
+   ],
+   "ever_subscribed": true,
+   "tiktok_orders": 0,
+   "first_order": "2025-04-23",
+   "days_since_last_order": 564,
+   "days_on_list": 594,
+   "emails_received_12mo": 0,
+   "emails_opened_12mo": 0,
+   "emails_clicked_12mo": 0,
+   "site_browsing_events": 0,
+   "interests": [
+    "fitness",
+    "cruise_highend_propensity",
+    "golf_pga_enthusiast_propensity",
+    "boating"
+   ]
+  }
+ },
+ {
+  "agent_id": "B005",
+  "archetype_id": "A02",
+  "seed_lead_id": "L1563393",
+  "weight": 0.00991,
+  "profile": {
+   "age": 69,
+   "gender": "M",
+   "state": "TN",
+   "income_band": "<$100K",
+   "home": "Home Owner",
+   "kids": null,
+   "marital": "M",
+   "orders": 3,
+   "lifetime_spend_index": 137.0,
+   "products_bought": [
+    "Focus+ Capsules 150mg"
+   ],
+   "ever_subscribed": true,
+   "tiktok_orders": 0,
+   "first_order": "2026-02-06",
+   "days_since_last_order": 220,
+   "days_on_list": 438,
+   "emails_received_12mo": 39,
+   "emails_opened_12mo": 6,
+   "emails_clicked_12mo": 2,
+   "site_browsing_events": 20,
+   "interests": [
+    "hunting"
+   ]
+  }
+ },
+ {
+  "agent_id": "B006",
+  "archetype_id": "A02",
+  "seed_lead_id": "L1582504",
+  "weight": 0.00991,
+  "profile": {
+   "age": 48,
+   "gender": "M",
+   "state": "CA",
+   "income_band": "<$100K",
+   "home": "Renter",
+   "kids": null,
+   "marital": "M",
+   "orders": 8,
+   "lifetime_spend_index": 314.0,
+   "products_bought": [
+    "Focus+ Capsules 150mg"
+   ],
+   "ever_subscribed": true,
+   "tiktok_orders": 0,
+   "first_order": "2025-07-06",
+   "days_since_last_order": 124,
+   "days_on_list": 520,
+   "emails_received_12mo": 5,
+   "emails_opened_12mo": 0,
+   "emails_clicked_12mo": 0,
+   "site_browsing_events": 0,
+   "interests": []
+  }
+ },
+ {
+  "agent_id": "B007",
+  "archetype_id": "A02",
+  "seed_lead_id": "L1564817",
+  "weight": 0.00991,
+  "profile": {
+   "age": 60,
+   "gender": "M",
+   "state": "ME",
+   "income_band": "<$100K",
+   "home": "Home Owner",
+   "kids": null,
+   "marital": "M",
+   "orders": 3,
+   "lifetime_spend_index": 199.0,
+   "products_bought": [
+    "Focus+ Capsules 150mg"
+   ],
+   "ever_subscribed": true,
+   "tiktok_orders": 0,
+   "first_order": "2025-12-29",
+   "days_since_last_order": 190,
+   "days_on_list": 344,
+   "emails_received_12mo": 94,
+   "emails_opened_12mo": 8,
+   "emails_clicked_12mo": 2,
+   "site_browsing_events": 9,
+   "interests": []
+  }
+ },
+ {
+  "agent_id": "B008",
+  "archetype_id": "A02",
+  "seed_lead_id": "L1565814",
+  "weight": 0.00991,
+  "profile": {
+   "age": null,
+   "gender": null,
+   "state": "California",
+   "income_band": null,
+   "home": null,
+   "kids": null,
+   "marital": null,
+   "orders": 6,
+   "lifetime_spend_index": 235.0,
+   "products_bought": [
+    "Focus+ Capsules 150mg"
+   ],
+   "ever_subscribed": true,
+   "tiktok_orders": 0,
+   "first_order": "2026-02-11",
+   "days_since_last_order": 160,
+   "days_on_list": 310,
+   "emails_received_12mo": 85,
+   "emails_opened_12mo": 4,
+   "emails_clicked_12mo": 0,
+   "site_browsing_events": 52,
+   "interests": []
+  }
+ },
+ {
+  "agent_id": "B009",
+  "archetype_id": "A02",
+  "seed_lead_id": "L1581940",
+  "weight": 0.00991,
+  "profile": {
+   "age": 63,
+   "gender": "F",
+   "state": "GA",
+   "income_band": "<$100K",
+   "home": "Home Owner",
+   "kids": 0.0,
+   "marital": "M",
+   "orders": 3,
+   "lifetime_spend_index": 112.0,
+   "products_bought": [
+    "Focus+ Capsules 150mg"
+   ],
+   "ever_subscribed": true,
+   "tiktok_orders": 0,
+   "first_order": "2026-06-21",
+   "days_since_last_order": 114,
+   "days_on_list": 170,
+   "emails_received_12mo": 34,
+   "emails_opened_12mo": 4,
+   "emails_clicked_12mo": 0,
+   "site_browsing_events": 10,
+   "interests": [
+    "travel_foreign",
+    "dog_owner",
+    "walking",
+    "pet_owner"
+   ]
+  }
+ },
+ {
+  "agent_id": "B010",
+  "archetype_id": "A02",
+  "seed_lead_id": "L1600200",
+  "weight": 0.00991,
+  "profile": {
+   "age": 44,
+   "gender": "M",
+   "state": "NJ",
+   "income_band": "<$100K",
+   "home": "Renter",
+   "kids": null,
+   "marital": null,
+   "orders": 4,
+   "lifetime_spend_index": 146.0,
+   "products_bought": [
+    "Focus+ Capsules 150mg",
+    "Focus+ Liquid Drops 150mg"
+   ],
+   "ever_subscribed": true,
+   "tiktok_orders": 0,
+   "first_order": "2026-07-07",
+   "days_since_last_order": 70,
+   "days_on_list": 177,
+   "emails_received_12mo": 27,
+   "emails_opened_12mo": 4,
+   "emails_clicked_12mo": 0,
+   "site_browsing_events": 22,
+   "interests": [
+    "sports_general_interest_exp",
+    "dog_owner",
+    "pet_owner",
+    "hunting"
+   ]
+  }
+ },
+ {
+  "agent_id": "B011",
+  "archetype_id": "A02",
+  "seed_lead_id": "L1567499",
+  "weight": 0.00991,
+  "profile": {
+   "age": 53,
+   "gender": "F",
+   "state": "CA",
+   "income_band": "<$100K",
+   "home": "Renter",
+   "kids": null,
+   "marital": null,
+   "orders": 3,
+   "lifetime_spend_index": 116.0,
+   "products_bought": [
+    "Focus+ Capsules 150mg"
+   ],
+   "ever_subscribed": true,
+   "tiktok_orders": 0,
+   "first_order": "2025-09-28",
+   "days_since_last_order": 345,
+   "days_on_list": 438,
+   "emails_received_12mo": 114,
+   "emails_opened_12mo": 12,
+   "emails_clicked_12mo": 1,
+   "site_browsing_events": 0,
+   "interests": []
+  }
+ },
+ {
+  "agent_id": "B012",
+  "archetype_id": "A02",
+  "seed_lead_id": "L1572113",
+  "weight": 0.00991,
+  "profile": {
+   "age": 60,
+   "gender": "M",
+   "state": "IN",
+   "income_band": "<$100K",
+   "home": "Home Owner",
+   "kids": null,
+   "marital": null,
+   "orders": 5,
+   "lifetime_spend_index": 197.0,
+   "products_bought": [
+    "Focus+ Capsules 150mg"
+   ],
+   "ever_subscribed": true,
+   "tiktok_orders": 0,
+   "first_order": "2025-06-16",
+   "days_since_last_order": 414,
+   "days_on_list": 540,
+   "emails_received_12mo": 46,
+   "emails_opened_12mo": 6,
+   "emails_clicked_12mo": 0,
+   "site_browsing_events": 0,
+   "interests": [
+    "sports_general_interest_exp",
+    "outdoors",
+    "car_rental_frequent_propensity",
+    "golf_playing_propensity"
+   ]
+  }
+ },
+ {
+  "agent_id": "B013",
+  "archetype_id": "A02",
+  "seed_lead_id": "L1590773",
+  "weight": 0.00991,
+  "profile": {
+   "age": null,
+   "gender": null,
+   "state": "England",
+   "income_band": null,
+   "home": null,
+   "kids": null,
+   "marital": null,
+   "orders": 2,
+   "lifetime_spend_index": 150.0,
+   "products_bought": [
+    "Focus+ Capsules 150mg"
+   ],
+   "ever_subscribed": true,
+   "tiktok_orders": 0,
+   "first_order": "2025-09-10",
+   "days_since_last_order": 423,
+   "days_on_list": 454,
+   "emails_received_12mo": 11,
+   "emails_opened_12mo": 1,
+   "emails_clicked_12mo": 1,
+   "site_browsing_events": 0,
+   "interests": []
+  }
+ },
+ {
+  "agent_id": "B014",
+  "archetype_id": "A02",
+  "seed_lead_id": "L1605660",
+  "weight": 0.00991,
+  "profile": {
+   "age": null,
+   "gender": null,
+   "state": "New Jersey",
+   "income_band": null,
+   "home": null,
+   "kids": null,
+   "marital": null,
+   "orders": 2,
+   "lifetime_spend_index": 150.0,
+   "products_bought": [
+    "Focus+ Capsules 150mg"
+   ],
+   "ever_subscribed": true,
+   "tiktok_orders": 0,
+   "first_order": "2025-10-13",
+   "days_since_last_order": 390,
+   "days_on_list": 421,
+   "emails_received_12mo": 46,
+   "emails_opened_12mo": 4,
+   "emails_clicked_12mo": 1,
+   "site_browsing_events": 0,
+   "interests": []
+  }
+ },
+ {
+  "agent_id": "B015",
+  "archetype_id": "A02",
+  "seed_lead_id": "L1588861",
+  "weight": 0.00991,
+  "profile": {
+   "age": 65,
+   "gender": "M",
+   "state": "NV",
+   "income_band": "<$100K",
+   "home": null,
+   "kids": 1.0,
+   "marital": "M",
+   "orders": 3,
+   "lifetime_spend_index": 188.0,
+   "products_bought": [
+    "Focus+ Capsules 150mg"
+   ],
+   "ever_subscribed": true,
+   "tiktok_orders": 0,
+   "first_order": "2025-09-25",
+   "days_since_last_order": 378,
+   "days_on_list": 439,
+   "emails_received_12mo": 20,
+   "emails_opened_12mo": 4,
+   "emails_clicked_12mo": 0,
+   "site_browsing_events": 0,
+   "interests": [
+    "home_improvement_interest",
+    "fitness",
+    "car_rental_frequent_propensity",
+    "gardening"
+   ]
+  }
+ },
+ {
+  "agent_id": "B016",
+  "archetype_id": "A02",
+  "seed_lead_id": "L1580681",
+  "weight": 0.00991,
+  "profile": {
+   "age": 62,
+   "gender": "M",
+   "state": "TN",
+   "income_band": "$101K - $250K",
+   "home": "Home Owner",
+   "kids": null,
+   "marital": "M",
+   "orders": 4,
+   "lifetime_spend_index": 283.0,
+   "products_bought": [
+    "Focus+ Capsules 150mg"
+   ],
+   "ever_subscribed": true,
+   "tiktok_orders": 0,
+   "first_order": "2025-10-06",
+   "days_since_last_order": 263,
+   "days_on_list": 440,
+   "emails_received_12mo": 101,
+   "emails_opened_12mo": 10,
+   "emails_clicked_12mo": 2,
+   "site_browsing_events": 25,
+   "interests": [
+    "sports_general_interest_exp",
+    "dog_owner",
+    "pet_owner",
+    "home_improvement_interest"
+   ]
+  }
+ },
+ {
+  "agent_id": "B017",
+  "archetype_id": "A02",
+  "seed_lead_id": "L1606403",
+  "weight": 0.00991,
+  "profile": {
+   "age": 65,
+   "gender": "F",
+   "state": "TX",
+   "income_band": "<$100K",
+   "home": "Home Owner",
+   "kids": 0.0,
+   "marital": "M",
+   "orders": 6,
+   "lifetime_spend_index": 382.0,
+   "products_bought": [
+    "Cold-Pressed Botanical Oil",
+    "Focus + Restore Bundle",
+    "Focus+ Capsules 150mg"
+   ],
+   "ever_subscribed": true,
+   "tiktok_orders": 0,
+   "first_order": "2025-02-22",
+   "days_since_last_order": 281,
+   "days_on_list": 654,
+   "emails_received_12mo": 13,
+   "emails_opened_12mo": 2,
+   "emails_clicked_12mo": 1,
+   "site_browsing_events": 13,
+   "interests": [
+    "womens_home_living_affinity",
+    "cooking",
+    "home_improvement_interest",
+    "hotel_economy_propensity"
+   ]
+  }
+ },
+ {
+  "agent_id": "B018",
+  "archetype_id": "A02",
+  "seed_lead_id": "L1563823",
+  "weight": 0.00991,
+  "profile": {
+   "age": 68,
+   "gender": "M",
+   "state": "CA",
+   "income_band": "<$100K",
+   "home": "Renter",
+   "kids": null,
+   "marital": null,
+   "orders": 6,
+   "lifetime_spend_index": 326.0,
+   "products_bought": [
+    "Focus+ Capsules 150mg"
+   ],
+   "ever_subscribed": true,
+   "tiktok_orders": 2,
+   "first_order": "2025-09-05",
+   "days_since_last_order": 368,
+   "days_on_list": 512,
+   "emails_received_12mo": 6,
+   "emails_opened_12mo": 1,
+   "emails_clicked_12mo": 0,
+   "site_browsing_events": 0,
+   "interests": []
+  }
+ },
+ {
+  "agent_id": "B019",
+  "archetype_id": "A03",
+  "seed_lead_id": "L1568638",
+  "weight": 0.00989,
+  "profile": {
+   "age": 40,
+   "gender": "F",
+   "state": "AZ",
+   "income_band": "<$100K",
+   "home": "Renter",
+   "kids": 2.0,
+   "marital": "S",
+   "orders": 2,
+   "lifetime_spend_index": 69.0,
+   "products_bought": [
+    "Focus+ Capsules 150mg"
+   ],
+   "ever_subscribed": false,
+   "tiktok_orders": 2,
+   "first_order": "2025-07-18",
+   "days_since_last_order": 414,
+   "days_on_list": 508,
+   "emails_received_12mo": 16,
+   "emails_opened_12mo": 1,
+   "emails_clicked_12mo": 0,
+   "site_browsing_events": 0,
+   "interests": [
+    "apparel_accessories_interest",
+    "mens_apparel_interest"
+   ]
+  }
+ },
+ {
+  "agent_id": "B020",
+  "archetype_id": "A03",
+  "seed_lead_id": "L1583692",
+  "weight": 0.00989,
+  "profile": {
+   "age": 65,
+   "gender": "M",
+   "state": "CA",
+   "income_band": "<$100K",
+   "home": "Renter",
+   "kids": null,
+   "marital": "M",
+   "orders": 2,
+   "lifetime_spend_index": 120.0,
+   "products_bought": [
+    "Focus+ Capsules 150mg"
+   ],
+   "ever_subscribed": false,
+   "tiktok_orders": 2,
+   "first_order": "2025-03-20",
+   "days_since_last_order": 628,
+   "days_on_list": 628,
+   "emails_received_12mo": 9,
+   "emails_opened_12mo": 1,
+   "emails_clicked_12mo": 0,
+   "site_browsing_events": 0,
+   "interests": [
+    "outdoors",
+    "fishing",
+    "hockey_playing_propensity"
+   ]
+  }
+ },
+ {
+  "agent_id": "B021",
+  "archetype_id": "A03",
+  "seed_lead_id": "L1563820",
+  "weight": 0.00989,
+  "profile": {
+   "age": null,
+   "gender": null,
+   "state": "California",
+   "income_band": null,
+   "home": null,
+   "kids": null,
+   "marital": null,
+   "orders": 2,
+   "lifetime_spend_index": 77.0,
+   "products_bought": [
+    "Focus+ Capsules 150mg"
+   ],
+   "ever_subscribed": false,
+   "tiktok_orders": 2,
+   "first_order": "2025-04-01",
+   "days_since_last_order": 602,
+   "days_on_list": 616,
+   "emails_received_12mo": 9,
+   "emails_opened_12mo": 1,
+   "emails_clicked_12mo": 0,
+   "site_browsing_events": 0,
+   "interests": []
+  }
+ },
+ {
+  "agent_id": "B022",
+  "archetype_id": "A03",
+  "seed_lead_id": "L1592943",
+  "weight": 0.00989,
+  "profile": {
+   "age": 73,
+   "gender": "M",
+   "state": "IL",
+   "income_band": "$101K - $250K",
+   "home": null,
+   "kids": 0.0,
+   "marital": "M",
+   "orders": 2,
+   "lifetime_spend_index": 55.0,
+   "products_bought": [
+    "Focus+ Capsules 150mg"
+   ],
+   "ever_subscribed": false,
+   "tiktok_orders": 2,
+   "first_order": "2026-07-01",
+   "days_since_last_order": 132,
+   "days_on_list": 160,
+   "emails_received_12mo": 29,
+   "emails_opened_12mo": 4,
+   "emails_clicked_12mo": 0,
+   "site_browsing_events": 0,
+   "interests": [
+    "sports_general_interest_exp",
+    "cooking",
+    "pet_owner",
+    "cosmetics"
+   ]
+  }
+ },
+ {
+  "agent_id": "B023",
+  "archetype_id": "A03",
+  "seed_lead_id": "L1597179",
+  "weight": 0.00989,
+  "profile": {
+   "age": 53,
+   "gender": "M",
+   "state": "OH",
+   "income_band": "<$100K",
+   "home": "Home Owner",
+   "kids": 1.0,
+   "marital": "M",
+   "orders": 2,
+   "lifetime_spend_index": 104.0,
+   "products_bought": [
+    "Focus+ Capsules 150mg"
+   ],
+   "ever_subscribed": false,
+   "tiktok_orders": 2,
+   "first_order": "2025-06-19",
+   "days_since_last_order": 376,
+   "days_on_list": 537,
+   "emails_received_12mo": 0,
+   "emails_opened_12mo": 0,
+   "emails_clicked_12mo": 0,
+   "site_browsing_events": 0,
+   "interests": [
+    "hotel_luxury_propensity",
+    "sports_general_interest_exp",
+    "dog_owner",
+    "walking"
+   ]
+  }
+ },
+ {
+  "agent_id": "B024",
+  "archetype_id": "A04",
+  "seed_lead_id": "L1591416",
+  "weight": 0.00982,
+  "profile": {
+   "age": 55,
+   "gender": "M",
+   "state": "MI",
+   "income_band": "<$100K",
+   "home": "Home Owner",
+   "kids": 2.0,
+   "marital": "M",
+   "orders": 1,
+   "lifetime_spend_index": 41.0,
+   "products_bought": [
+    "Focus+ Capsules 150mg"
+   ],
+   "ever_subscribed": false,
+   "tiktok_orders": 1,
+   "first_order": "2025-03-14",
+   "days_since_last_order": 634,
+   "days_on_list": 634,
+   "emails_received_12mo": 1,
+   "emails_opened_12mo": 0,
+   "emails_clicked_12mo": 0,
+   "site_browsing_events": 0,
+   "interests": [
+    "sports_general_interest_exp",
+    "pet_owner",
+    "home_improvement_interest",
+    "camping_hiking"
+   ]
+  }
+ },
+ {
+  "agent_id": "B025",
+  "archetype_id": "A04",
+  "seed_lead_id": "L1564862",
+  "weight": 0.00982,
+  "profile": {
+   "age": 53,
+   "gender": "M",
+   "state": "MO",
+   "income_band": "<$100K",
+   "home": "Renter",
+   "kids": 1.0,
+   "marital": "M",
+   "orders": 1,
+   "lifetime_spend_index": 32.0,
+   "products_bought": [
+    "Focus+ Capsules 150mg"
+   ],
+   "ever_subscribed": false,
+   "tiktok_orders": 1,
+   "first_order": "2026-05-27",
+   "days_since_last_order": 195,
+   "days_on_list": 195,
+   "emails_received_12mo": 19,
+   "emails_opened_12mo": 3,
+   "emails_clicked_12mo": 0,
+   "site_browsing_events": 0,
+   "interests": []
+  }
+ },
+ {
+  "agent_id": "B026",
+  "archetype_id": "A04",
+  "seed_lead_id": "L1593876",
+  "weight": 0.00982,
+  "profile": {
+   "age": 37,
+   "gender": "F",
+   "state": "IN",
+   "income_band": "<$100K",
+   "home": "Renter",
+   "kids": null,
+   "marital": null,
+   "orders": 1,
+   "lifetime_spend_index": 41.0,
+   "products_bought": [
+    "Focus+ Capsules 150mg"
+   ],
+   "ever_subscribed": false,
+   "tiktok_orders": 1,
+   "first_order": "2025-03-17",
+   "days_since_last_order": 631,
+   "days_on_list": 631,
+   "emails_received_12mo": 1,
+   "emails_opened_12mo": 0,
+   "emails_clicked_12mo": 0,
+   "site_browsing_events": 0,
+   "interests": [
+    "canoeing_kayaking_propensity",
+    "snow_sports_propensity",
+    "tennis_playing_propensity",
+    "hockey_playing_propensity"
+   ]
+  }
+ },
+ {
+  "agent_id": "B027",
+  "archetype_id": "A04",
+  "seed_lead_id": "L1590510",
+  "weight": 0.00982,
+  "profile": {
+   "age": null,
+   "gender": null,
+   "state": "Kentucky",
+   "income_band": null,
+   "home": null,
+   "kids": null,
+   "marital": null,
+   "orders": 1,
+   "lifetime_spend_index": 24.0,
+   "products_bought": [
+    "Focus+ Capsules 150mg"
+   ],
+   "ever_subscribed": false,
+   "tiktok_orders": 1,
+   "first_order": "2026-04-04",
+   "days_since_last_order": 248,
+   "days_on_list": 248,
+   "emails_received_12mo": 14,
+   "emails_opened_12mo": 0,
+   "emails_clicked_12mo": 0,
+   "site_browsing_events": 0,
+   "interests": []
+  }
+ },
+ {
+  "agent_id": "B028",
+  "archetype_id": "A04",
+  "seed_lead_id": "L1607591",
+  "weight": 0.00982,
+  "profile": {
+   "age": 60,
+   "gender": "F",
+   "state": "MN",
+   "income_band": "$101K - $250K",
+   "home": "Home Owner",
+   "kids": 0.0,
+   "marital": "M",
+   "orders": 1,
+   "lifetime_spend_index": 42.0,
+   "products_bought": [
+    "Focus+ Capsules 150mg"
+   ],
+   "ever_subscribed": false,
+   "tiktok_orders": 1,
+   "first_order": "2025-06-12",
+   "days_since_last_order": 544,
+   "days_on_list": 544,
+   "emails_received_12mo": 0,
+   "emails_opened_12mo": 0,
+   "emails_clicked_12mo": 0,
+   "site_browsing_events": 0,
+   "interests": [
+    "hotel_luxury_propensity",
+    "air_travel_frequent_propensity",
+    "hotel_economy_propensity",
+    "cruise_highend_propensity"
+   ]
+  }
+ },
+ {
+  "agent_id": "B029",
+  "archetype_id": "A04",
+  "seed_lead_id": "L1599427",
+  "weight": 0.00982,
+  "profile": {
+   "age": null,
+   "gender": null,
+   "state": "Kentucky",
+   "income_band": null,
+   "home": null,
+   "kids": null,
+   "marital": null,
+   "orders": 1,
+   "lifetime_spend_index": 30.0,
+   "products_bought": [
+    "Focus+ Capsules 150mg"
+   ],
+   "ever_subscribed": false,
+   "tiktok_orders": 1,
+   "first_order": "2025-10-10",
+   "days_since_last_order": 424,
+   "days_on_list": 424,
+   "emails_received_12mo": 3,
+   "emails_opened_12mo": 0,
+   "emails_clicked_12mo": 0,
+   "site_browsing_events": 0,
+   "interests": []
+  }
+ },
+ {
+  "agent_id": "B030",
+  "archetype_id": "A04",
+  "seed_lead_id": "L1573588",
+  "weight": 0.00982,
+  "profile": {
+   "age": null,
+   "gender": null,
+   "state": "Arizona",
+   "income_band": null,
+   "home": null,
+   "kids": null,
+   "marital": null,
+   "orders": 1,
+   "lifetime_spend_index": 34.0,
+   "products_bought": [
+    "Focus+ Capsules 150mg"
+   ],
+   "ever_subscribed": false,
+   "tiktok_orders": 1,
+   "first_order": "2025-06-12",
+   "days_since_last_order": 544,
+   "days_on_list": 544,
+   "emails_received_12mo": 0,
+   "emails_opened_12mo": 0,
+   "emails_clicked_12mo": 0,
+   "site_browsing_events": 0,
+   "interests": []
+  }
+ },
+ {
+  "agent_id": "B031",
+  "archetype_id": "A04",
+  "seed_lead_id": "L1578864",
+  "weight": 0.00982,
+  "profile": {
+   "age": null,
+   "gender": null,
+   "state": "California",
+   "income_band": null,
+   "home": null,
+   "kids": null,
+   "marital": null,
+   "orders": 1,
+   "lifetime_spend_index": 42.0,
+   "products_bought": [
+    "Focus+ Capsules 150mg"
+   ],
+   "ever_subscribed": false,
+   "tiktok_orders": 1,
+   "first_order": "2025-03-18",
+   "days_since_last_order": 630,
+   "days_on_list": 630,
+   "emails_received_12mo": 1,
+   "emails_opened_12mo": 0,
+   "emails_clicked_12mo": 0,
+   "site_browsing_events": 0,
+   "interests": []
+  }
+ },
+ {
+  "agent_id": "B032",
+  "archetype_id": "A04",
+  "seed_lead_id": "L1591805",
+  "weight": 0.00982,
+  "profile": {
+   "age": null,
+   "gender": null,
+   "state": "Illinois",
+   "income_band": null,
+   "home": null,
+   "kids": null,
+   "marital": null,
+   "orders": 1,
+   "lifetime_spend_index": 42.0,
+   "products_bought": [
+    "Focus+ Capsules 150mg"
+   ],
+   "ever_subscribed": false,
+   "tiktok_orders": 1,
+   "first_order": "2025-04-24",
+   "days_since_last_order": 593,
+   "days_on_list": 593,
+   "emails_received_12mo": 0,
+   "emails_opened_12mo": 0,
+   "emails_clicked_12mo": 0,
+   "site_browsing_events": 0,
+   "interests": []
+  }
+ },
+ {
+  "agent_id": "B033",
+  "archetype_id": "A04",
+  "seed_lead_id": "L1562348",
+  "weight": 0.00982,
+  "profile": {
+   "age": null,
+   "gender": null,
+   "state": "Mississippi",
+   "income_band": null,
+   "home": null,
+   "kids": null,
+   "marital": null,
+   "orders": 1,
+   "lifetime_spend_index": 41.0,
+   "products_bought": [
+    "Focus+ Capsules 150mg"
+   ],
+   "ever_subscribed": false,
+   "tiktok_orders": 1,
+   "first_order": "2025-09-24",
+   "days_since_last_order": 440,
+   "days_on_list": 440,
+   "emails_received_12mo": 3,
+   "emails_opened_12mo": 1,
+   "emails_clicked_12mo": 0,
+   "site_browsing_events": 0,
+   "interests": []
+  }
+ },
+ {
+  "agent_id": "B034",
+  "archetype_id": "A04",
+  "seed_lead_id": "L1582961",
+  "weight": 0.00982,
+  "profile": {
+   "age": null,
+   "gender": null,
+   "state": "California",
+   "income_band": null,
+   "home": null,
+   "kids": null,
+   "marital": null,
+   "orders": 1,
+   "lifetime_spend_index": 34.0,
+   "products_bought": [
+    "Focus+ Capsules 150mg"
+   ],
+   "ever_subscribed": false,
+   "tiktok_orders": 1,
+   "first_order": "2026-01-02",
+   "days_since_last_order": 340,
+   "days_on_list": 340,
+   "emails_received_12mo": 26,
+   "emails_opened_12mo": 9,
+   "emails_clicked_12mo": 0,
+   "site_browsing_events": 9,
+   "interests": []
+  }
+ },
+ {
+  "agent_id": "B035",
+  "archetype_id": "A04",
+  "seed_lead_id": "L1568755",
+  "weight": 0.00982,
+  "profile": {
+   "age": 43,
+   "gender": "M",
+   "state": "MN",
+   "income_band": "<$100K",
+   "home": "Home Owner",
+   "kids": 2.0,
+   "marital": "M",
+   "orders": 1,
+   "lifetime_spend_index": 42.0,
+   "products_bought": [
+    "Focus+ Capsules 150mg"
+   ],
+   "ever_subscribed": false,
+   "tiktok_orders": 1,
+   "first_order": "2025-05-12",
+   "days_since_last_order": 575,
+   "days_on_list": 575,
+   "emails_received_12mo": 0,
+   "emails_opened_12mo": 0,
+   "emails_clicked_12mo": 0,
+   "site_browsing_events": 0,
+   "interests": [
+    "hotel_luxury_propensity",
+    "hotel_economy_propensity",
+    "cruise_highend_propensity",
+    "golf_playing_propensity"
+   ]
+  }
+ },
+ {
+  "agent_id": "B036",
+  "archetype_id": "A04",
+  "seed_lead_id": "L1566743",
+  "weight": 0.00982,
+  "profile": {
+   "age": 40,
+   "gender": null,
+   "state": "NY",
+   "income_band": "<$100K",
+   "home": "Home Owner",
+   "kids": null,
+   "marital": null,
+   "orders": 1,
+   "lifetime_spend_index": 33.0,
+   "products_bought": [
+    "Focus+ Capsules 150mg"
+   ],
+   "ever_subscribed": false,
+   "tiktok_orders": 1,
+   "first_order": "2025-07-05",
+   "days_since_last_order": 521,
+   "days_on_list": 521,
+   "emails_received_12mo": 0,
+   "emails_opened_12mo": 0,
+   "emails_clicked_12mo": 0,
+   "site_browsing_events": 0,
+   "interests": [
+    "sports_general_interest_exp",
+    "football_interest"
+   ]
+  }
+ },
+ {
+  "agent_id": "B037",
+  "archetype_id": "A04",
+  "seed_lead_id": "L1564826",
+  "weight": 0.00982,
+  "profile": {
+   "age": null,
+   "gender": null,
+   "state": "Iowa",
+   "income_band": null,
+   "home": null,
+   "kids": null,
+   "marital": null,
+   "orders": 1,
+   "lifetime_spend_index": 41.0,
+   "products_bought": [
+    "Focus+ Capsules 150mg"
+   ],
+   "ever_subscribed": false,
+   "tiktok_orders": 1,
+   "first_order": "2025-09-25",
+   "days_since_last_order": 439,
+   "days_on_list": 439,
+   "emails_received_12mo": 3,
+   "emails_opened_12mo": 0,
+   "emails_clicked_12mo": 0,
+   "site_browsing_events": 0,
+   "interests": []
+  }
+ },
+ {
+  "agent_id": "B038",
+  "archetype_id": "A04",
+  "seed_lead_id": "L1597092",
+  "weight": 0.00982,
+  "profile": {
+   "age": 35,
+   "gender": "M",
+   "state": "AZ",
+   "income_band": "<$100K",
+   "home": "Home Owner",
+   "kids": 1.0,
+   "marital": "S",
+   "orders": 1,
+   "lifetime_spend_index": 43.0,
+   "products_bought": [
+    "Focus+ Capsules 150mg"
+   ],
+   "ever_subscribed": false,
+   "tiktok_orders": 1,
+   "first_order": "2025-03-24",
+   "days_since_last_order": 624,
+   "days_on_list": 624,
+   "emails_received_12mo": 1,
+   "emails_opened_12mo": 0,
+   "emails_clicked_12mo": 0,
+   "site_browsing_events": 0,
+   "interests": [
+    "sports_general_interest_exp",
+    "camping_hiking",
+    "vacation_beach_propensity",
+    "fitness"
+   ]
+  }
+ },
+ {
+  "agent_id": "B039",
+  "archetype_id": "A04",
+  "seed_lead_id": "L1567321",
+  "weight": 0.00982,
+  "profile": {
+   "age": null,
+   "gender": null,
+   "state": "Georgia",
+   "income_band": null,
+   "home": null,
+   "kids": null,
+   "marital": null,
+   "orders": 1,
+   "lifetime_spend_index": 42.0,
+   "products_bought": [
+    "Focus+ Capsules 150mg"
+   ],
+   "ever_subscribed": false,
+   "tiktok_orders": 1,
+   "first_order": "2025-05-20",
+   "days_since_last_order": 567,
+   "days_on_list": 567,
+   "emails_received_12mo": 0,
+   "emails_opened_12mo": 0,
+   "emails_clicked_12mo": 0,
+   "site_browsing_events": 0,
+   "interests": []
+  }
+ },
+ {
+  "agent_id": "B040",
+  "archetype_id": "A04",
+  "seed_lead_id": "L1571920",
+  "weight": 0.00982,
+  "profile": {
+   "age": 51,
+   "gender": "M",
+   "state": "CA",
+   "income_band": "$101K - $250K",
+   "home": "Home Owner",
+   "kids": null,
+   "marital": "M",
+   "orders": 1,
+   "lifetime_spend_index": 60.0,
+   "products_bought": [
+    "Focus+ Capsules 150mg"
+   ],
+   "ever_subscribed": false,
+   "tiktok_orders": 1,
+   "first_order": "2025-07-09",
+   "days_since_last_order": 517,
+   "days_on_list": 517,
+   "emails_received_12mo": 0,
+   "emails_opened_12mo": 0,
+   "emails_clicked_12mo": 0,
+   "site_browsing_events": 0,
+   "interests": [
+    "hotel_luxury_propensity",
+    "sports_general_interest_exp",
+    "hotel_economy_propensity",
+    "vacation_beach_propensity"
+   ]
+  }
+ },
+ {
+  "agent_id": "B041",
+  "archetype_id": "A04",
+  "seed_lead_id": "L1579151",
+  "weight": 0.00982,
+  "profile": {
+   "age": null,
+   "gender": null,
+   "state": "Missouri",
+   "income_band": null,
+   "home": null,
+   "kids": null,
+   "marital": null,
+   "orders": 1,
+   "lifetime_spend_index": 42.0,
+   "products_bought": [
+    "Focus+ Capsules 150mg"
+   ],
+   "ever_subscribed": false,
+   "tiktok_orders": 1,
+   "first_order": "2026-01-10",
+   "days_since_last_order": 332,
+   "days_on_list": 332,
+   "emails_received_12mo": 23,
+   "emails_opened_12mo": 2,
+   "emails_clicked_12mo": 0,
+   "site_browsing_events": 0,
+   "interests": []
+  }
+ },
+ {
+  "agent_id": "B042",
+  "archetype_id": "A04",
+  "seed_lead_id": "L1602174",
+  "weight": 0.00982,
+  "profile": {
+   "age": null,
+   "gender": null,
+   "state": "New York",
+   "income_band": null,
+   "home": null,
+   "kids": null,
+   "marital": null,
+   "orders": 1,
+   "lifetime_spend_index": 27.0,
+   "products_bought": [
+    "Focus+ Capsules 150mg"
+   ],
+   "ever_subscribed": false,
+   "tiktok_orders": 1,
+   "first_order": "2025-10-30",
+   "days_since_last_order": 404,
+   "days_on_list": 404,
+   "emails_received_12mo": 10,
+   "emails_opened_12mo": 1,
+   "emails_clicked_12mo": 0,
+   "site_browsing_events": 0,
+   "interests": []
+  }
+ },
+ {
+  "agent_id": "B043",
+  "archetype_id": "A04",
+  "seed_lead_id": "L1565497",
+  "weight": 0.00982,
+  "profile": {
+   "age": 62,
+   "gender": "F",
+   "state": "TN",
+   "income_band": "<$100K",
+   "home": "Home Owner",
+   "kids": null,
+   "marital": "M",
+   "orders": 1,
+   "lifetime_spend_index": 43.0,
+   "products_bought": [
+    "Focus+ Capsules 150mg"
+   ],
+   "ever_subscribed": false,
+   "tiktok_orders": 1,
+   "first_order": "2025-03-19",
+   "days_since_last_order": 629,
+   "days_on_list": 629,
+   "emails_received_12mo": 1,
+   "emails_opened_12mo": 0,
+   "emails_clicked_12mo": 0,
+   "site_browsing_events": 0,
+   "interests": [
+    "hotel_luxury_propensity",
+    "air_travel_frequent_propensity",
+    "vacation_beach_propensity",
+    "fitness"
+   ]
+  }
+ },
+ {
+  "agent_id": "B044",
+  "archetype_id": "A04",
+  "seed_lead_id": "L1582355",
+  "weight": 0.00982,
+  "profile": {
+   "age": null,
+   "gender": null,
+   "state": "Nevada",
+   "income_band": null,
+   "home": null,
+   "kids": null,
+   "marital": null,
+   "orders": 1,
+   "lifetime_spend_index": 30.0,
+   "products_bought": [
+    "Focus+ Capsules 150mg"
+   ],
+   "ever_subscribed": false,
+   "tiktok_orders": 1,
+   "first_order": "2025-10-08",
+   "days_since_last_order": 426,
+   "days_on_list": 426,
+   "emails_received_12mo": 3,
+   "emails_opened_12mo": 0,
+   "emails_clicked_12mo": 0,
+   "site_browsing_events": 0,
+   "interests": []
+  }
+ },
+ {
+  "agent_id": "B045",
+  "archetype_id": "A04",
+  "seed_lead_id": "L1586604",
+  "weight": 0.00982,
+  "profile": {
+   "age": null,
+   "gender": null,
+   "state": "California",
+   "income_band": null,
+   "home": null,
+   "kids": null,
+   "marital": null,
+   "orders": 1,
+   "lifetime_spend_index": 43.0,
+   "products_bought": [
+    "Focus+ Capsules 150mg"
+   ],
+   "ever_subscribed": false,
+   "tiktok_orders": 1,
+   "first_order": "2025-03-01",
+   "days_since_last_order": 647,
+   "days_on_list": 647,
+   "emails_received_12mo": 1,
+   "emails_opened_12mo": 0,
+   "emails_clicked_12mo": 0,
+   "site_browsing_events": 0,
+   "interests": []
+  }
+ },
+ {
+  "agent_id": "B046",
+  "archetype_id": "A04",
+  "seed_lead_id": "L1602581",
+  "weight": 0.00982,
+  "profile": {
+   "age": 37,
+   "gender": "M",
+   "state": "CT",
+   "income_band": "<$100K",
+   "home": "Home Owner",
+   "kids": null,
+   "marital": null,
+   "orders": 1,
+   "lifetime_spend_index": 77.0,
+   "products_bought": [
+    "Focus+ Capsules 150mg"
+   ],
+   "ever_subscribed": false,
+   "tiktok_orders": 1,
+   "first_order": "2025-02-02",
+   "days_since_last_order": 674,
+   "days_on_list": 674,
+   "emails_received_12mo": 1,
+   "emails_opened_12mo": 0,
+   "emails_clicked_12mo": 0,
+   "site_browsing_events": 0,
+   "interests": [
+    "running",
+    "hotel_luxury_propensity",
+    "sports_general_interest_exp",
+    "air_travel_frequent_propensity"
+   ]
+  }
+ },
+ {
+  "agent_id": "B047",
+  "archetype_id": "A05",
+  "seed_lead_id": "L1572779",
+  "weight": 0.00953,
+  "profile": {
+   "age": null,
+   "gender": null,
+   "state": "Louisiana",
+   "income_band": null,
+   "home": null,
+   "kids": null,
+   "marital": null,
+   "orders": 6,
+   "lifetime_spend_index": 314.0,
+   "products_bought": [
+    "Northwind Restore Balm",
+    "Focus+ Capsules 150mg",
+    "Focus+ Capsules 150mg 2026"
+   ],
+   "ever_subscribed": false,
+   "tiktok_orders": 2,
+   "first_order": "2025-02-20",
+   "days_since_last_order": 59,
+   "days_on_list": 656,
+   "emails_received_12mo": 93,
+   "emails_opened_12mo": 18,
+   "emails_clicked_12mo": 4,
+   "site_browsing_events": 8,
+   "interests": []
+  }
+ },
+ {
+  "agent_id": "B048",
+  "archetype_id": "A05",
+  "seed_lead_id": "L1576944",
+  "weight": 0.00953,
+  "profile": {
+   "age": null,
+   "gender": null,
+   "state": "Wyoming",
+   "income_band": null,
+   "home": null,
+   "kids": null,
+   "marital": null,
+   "orders": 2,
+   "lifetime_spend_index": 40.0,
+   "products_bought": [
+    "Focus+ Capsules 150mg"
+   ],
+   "ever_subscribed": false,
+   "tiktok_orders": 0,
+   "first_order": "2025-10-29",
+   "days_since_last_order": 403,
+   "days_on_list": 463,
+   "emails_received_12mo": 51,
+   "emails_opened_12mo": 2,
+   "emails_clicked_12mo": 0,
+   "site_browsing_events": 1,
+   "interests": []
+  }
+ },
+ {
+  "agent_id": "B049",
+  "archetype_id": "A05",
+  "seed_lead_id": "L1577736",
+  "weight": 0.00953,
+  "profile": {
+   "age": 65,
+   "gender": "M",
+   "state": "FL",
+   "income_band": "$101K - $250K",
+   "home": "Home Owner",
+   "kids": 1.0,
+   "marital": "M",
+   "orders": 10,
+   "lifetime_spend_index": 841.0,
+   "products_bought": [
+    "Focus+ Liquid Drops 150mg",
+    "Focus+ Capsules 150mg"
+   ],
+   "ever_subscribed": false,
+   "tiktok_orders": 0,
+   "first_order": "2025-05-23",
+   "days_since_last_order": 47,
+   "days_on_list": 565,
+   "emails_received_12mo": 69,
+   "emails_opened_12mo": 6,
+   "emails_clicked_12mo": 2,
+   "site_browsing_events": 69,
+   "interests": [
+    "sports_general_interest_exp",
+    "dog_owner",
+    "pet_owner",
+    "home_improvement_interest"
+   ]
+  }
+ },
+ {
+  "agent_id": "B050",
+  "archetype_id": "A05",
+  "seed_lead_id": "L1567453",
+  "weight": 0.00953,
+  "profile": {
+   "age": 36,
+   "gender": "M",
+   "state": "NC",
+   "income_band": "$101K - $250K",
+   "home": "Home Owner",
+   "kids": 1.0,
+   "marital": "S",
+   "orders": 2,
+   "lifetime_spend_index": 138.0,
+   "products_bought": [
+    "Focus+ Capsules 150mg"
+   ],
+   "ever_subscribed": false,
+   "tiktok_orders": 0,
+   "first_order": "2025-08-02",
+   "days_since_last_order": 323,
+   "days_on_list": 493,
+   "emails_received_12mo": 32,
+   "emails_opened_12mo": 3,
+   "emails_clicked_12mo": 0,
+   "site_browsing_events": 8,
+   "interests": [
+    "sports_general_interest_exp",
+    "bargain_hunting_interest",
+    "cosmetics",
+    "travel_general_affinity"
+   ]
+  }
+ },
+ {
+  "agent_id": "B051",
+  "archetype_id": "A05",
+  "seed_lead_id": "L1600704",
+  "weight": 0.00953,
+  "profile": {
+   "age": 60,
+   "gender": "F",
+   "state": "IA",
+   "income_band": "<$100K",
+   "home": "Home Owner",
+   "kids": 2.0,
+   "marital": "S",
+   "orders": 4,
+   "lifetime_spend_index": 129.0,
+   "products_bought": [
+    "Cold-Pressed Botanical Oil",
+    "Focus + Restore Bundle"
+   ],
+   "ever_subscribed": false,
+   "tiktok_orders": 0,
+   "first_order": "2025-08-27",
+   "days_since_last_order": 341,
+   "days_on_list": 468,
+   "emails_received_12mo": 54,
+   "emails_opened_12mo": 3,
+   "emails_clicked_12mo": 1,
+   "site_browsing_events": 9,
+   "interests": [
+    "hotel_luxury_propensity",
+    "sports_general_interest_exp",
+    "air_travel_frequent_propensity",
+    "dog_owner"
+   ]
+  }
+ },
+ {
+  "agent_id": "B052",
+  "archetype_id": "A05",
+  "seed_lead_id": "L1607329",
+  "weight": 0.00953,
+  "profile": {
+   "age": 62,
+   "gender": "M",
+   "state": "OR",
+   "income_band": "<$100K",
+   "home": "Home Owner",
+   "kids": 1.0,
+   "marital": "M",
+   "orders": 2,
+   "lifetime_spend_index": 90.0,
+   "products_bought": [
+    "Focus+ Capsules 150mg"
+   ],
+   "ever_subscribed": false,
+   "tiktok_orders": 0,
+   "first_order": "2025-12-09",
+   "days_since_last_order": 317,
+   "days_on_list": 364,
+   "emails_received_12mo": 39,
+   "emails_opened_12mo": 5,
+   "emails_clicked_12mo": 0,
+   "site_browsing_events": 10,
+   "interests": [
+    "travel_foreign",
+    "crafts_affinity",
+    "bargain_hunting_interest",
+    "home_improvement_interest"
+   ]
+  }
+ },
+ {
+  "agent_id": "B053",
+  "archetype_id": "A05",
+  "seed_lead_id": "L1582368",
+  "weight": 0.00953,
+  "profile": {
+   "age": 81,
+   "gender": "F",
+   "state": "HI",
+   "income_band": "$101K - $250K",
+   "home": "Renter",
+   "kids": null,
+   "marital": "S",
+   "orders": 7,
+   "lifetime_spend_index": 770.0,
+   "products_bought": [
+    "Focus+ Capsules 150mg",
+    "Focus+ Liquid Drops 150mg"
+   ],
+   "ever_subscribed": false,
+   "tiktok_orders": 0,
+   "first_order": "2025-02-22",
+   "days_since_last_order": 29,
+   "days_on_list": 654,
+   "emails_received_12mo": 109,
+   "emails_opened_12mo": 11,
+   "emails_clicked_12mo": 0,
+   "site_browsing_events": 33,
+   "interests": [
+    "sports_general_interest_exp",
+    "air_travel_frequent_propensity",
+    "catalog_affinity",
+    "travel_foreign"
+   ]
+  }
+ },
+ {
+  "agent_id": "B054",
+  "archetype_id": "A06",
+  "seed_lead_id": "L1607008",
+  "weight": 0.01159,
+  "profile": {
+   "age": 71,
+   "gender": "F",
+   "state": "MA",
+   "income_band": "<$100K",
+   "home": "Home Owner",
+   "kids": null,
+   "marital": "M",
+   "orders": 1,
+   "lifetime_spend_index": 117.0,
+   "products_bought": [
+    "Focus+ Liquid Drops 150mg"
+   ],
+   "ever_subscribed": false,
+   "tiktok_orders": 0,
+   "first_order": "2026-11-16",
+   "days_since_last_order": 22,
+   "days_on_list": 22,
+   "emails_received_12mo": 15,
+   "emails_opened_12mo": 2,
+   "emails_clicked_12mo": 1,
+   "site_browsing_events": 1,
+   "interests": [
+    "sports_general_interest_exp",
+    "fitness",
+    "vacation_frequent_propensity",
+    "cruise_economy_propensity"
+   ]
+  }
+ },
+ {
+  "agent_id": "B055",
+  "archetype_id": "A06",
+  "seed_lead_id": "L1601857",
+  "weight": 0.01159,
+  "profile": {
+   "age": null,
+   "gender": null,
+   "state": "Pennsylvania",
+   "income_band": null,
+   "home": null,
+   "kids": null,
+   "marital": null,
+   "orders": 1,
+   "lifetime_spend_index": 45.0,
+   "products_bought": [
+    "Focus+ Liquid Drops 150mg"
+   ],
+   "ever_subscribed": false,
+   "tiktok_orders": 0,
+   "first_order": "2026-11-03",
+   "days_since_last_order": 35,
+   "days_on_list": 35,
+   "emails_received_12mo": 16,
+   "emails_opened_12mo": 3,
+   "emails_clicked_12mo": 1,
+   "site_browsing_events": 4,
+   "interests": []
+  }
+ },
+ {
+  "agent_id": "B056",
+  "archetype_id": "A06",
+  "seed_lead_id": "L1592724",
+  "weight": 0.01159,
+  "profile": {
+   "age": 31,
+   "gender": "M",
+   "state": "LA",
+   "income_band": "$101K - $250K",
+   "home": "Home Owner",
+   "kids": 2.0,
+   "marital": "S",
+   "orders": 1,
+   "lifetime_spend_index": 49.0,
+   "products_bought": [
+    "Focus+ Liquid Drops 150mg"
+   ],
+   "ever_subscribed": false,
+   "tiktok_orders": 0,
+   "first_order": "2026-11-08",
+   "days_since_last_order": 30,
+   "days_on_list": 30,
+   "emails_received_12mo": 13,
+   "emails_opened_12mo": 2,
+   "emails_clicked_12mo": 0,
+   "site_browsing_events": 3,
+   "interests": [
+    "sports_general_interest_exp",
+    "home_improvement_interest",
+    "hunting",
+    "canoeing_kayaking_propensity"
+   ]
+  }
+ },
+ {
+  "agent_id": "B057",
+  "archetype_id": "A07",
+  "seed_lead_id": "L1577208",
+  "weight": 0.00998,
+  "profile": {
+   "age": 55,
+   "gender": "M",
+   "state": "CO",
+   "income_band": "$251K - $500K",
+   "home": "Home Owner",
+   "kids": null,
+   "marital": "M",
+   "orders": 1,
+   "lifetime_spend_index": 50.0,
+   "products_bought": [
+    "Focus+ Capsules 150mg"
+   ],
+   "ever_subscribed": false,
+   "tiktok_orders": 0,
+   "first_order": "2026-08-24",
+   "days_since_last_order": 106,
+   "days_on_list": 106,
+   "emails_received_12mo": 37,
+   "emails_opened_12mo": 6,
+   "emails_clicked_12mo": 1,
+   "site_browsing_events": 2,
+   "interests": [
+    "hotel_luxury_propensity",
+    "sports_general_interest_exp",
+    "air_travel_frequent_propensity",
+    "hotel_economy_propensity"
+   ]
+  }
+ },
+ {
+  "agent_id": "B058",
+  "archetype_id": "A07",
+  "seed_lead_id": "L1572349",
+  "weight": 0.00998,
+  "profile": {
+   "age": 41,
+   "gender": "M",
+   "state": "OK",
+   "income_band": "<$100K",
+   "home": "Home Owner",
+   "kids": null,
+   "marital": "S",
+   "orders": 1,
+   "lifetime_spend_index": 58.0,
+   "products_bought": [
+    "Focus+ Capsules 150mg"
+   ],
+   "ever_subscribed": false,
+   "tiktok_orders": 0,
+   "first_order": "2025-08-02",
+   "days_since_last_order": 493,
+   "days_on_list": 500,
+   "emails_received_12mo": 0,
+   "emails_opened_12mo": 0,
+   "emails_clicked_12mo": 0,
+   "site_browsing_events": 0,
+   "interests": [
+    "hunting",
+    "vacation_frequent_propensity",
+    "hotel_frequent_propensity",
+    "cruise_economy_propensity"
+   ]
+  }
+ },
+ {
+  "agent_id": "B059",
+  "archetype_id": "A07",
+  "seed_lead_id": "L1599119",
+  "weight": 0.00998,
+  "profile": {
+   "age": 39,
+   "gender": "M",
+   "state": "CA",
+   "income_band": "<$100K",
+   "home": "Renter",
+   "kids": null,
+   "marital": null,
+   "orders": 1,
+   "lifetime_spend_index": 48.0,
+   "products_bought": [
+    "Focus+ Capsules 150mg"
+   ],
+   "ever_subscribed": false,
+   "tiktok_orders": 0,
+   "first_order": "2025-09-26",
+   "days_since_last_order": 438,
+   "days_on_list": 438,
+   "emails_received_12mo": 10,
+   "emails_opened_12mo": 1,
+   "emails_clicked_12mo": 0,
+   "site_browsing_events": 0,
+   "interests": [
+    "sports_general_interest_exp",
+    "vacation_beach_propensity",
+    "outdoors",
+    "running_propensity"
+   ]
+  }
+ },
+ {
+  "agent_id": "B060",
+  "archetype_id": "A07",
+  "seed_lead_id": "L1606990",
+  "weight": 0.00998,
+  "profile": {
+   "age": null,
+   "gender": null,
+   "state": "Wisconsin",
+   "income_band": null,
+   "home": null,
+   "kids": null,
+   "marital": null,
+   "orders": 1,
+   "lifetime_spend_index": 54.0,
+   "products_bought": [
+    "Cold-Pressed Botanical Oil"
+   ],
+   "ever_subscribed": false,
+   "tiktok_orders": 0,
+   "first_order": "2026-02-27",
+   "days_since_last_order": 284,
+   "days_on_list": 284,
+   "emails_received_12mo": 18,
+   "emails_opened_12mo": 2,
+   "emails_clicked_12mo": 0,
+   "site_browsing_events": 4,
+   "interests": []
+  }
+ },
+ {
+  "agent_id": "B061",
+  "archetype_id": "A07",
+  "seed_lead_id": "L1601056",
+  "weight": 0.00998,
+  "profile": {
+   "age": 59,
+   "gender": "M",
+   "state": "MI",
+   "income_band": "<$100K",
+   "home": "Home Owner",
+   "kids": 3.0,
+   "marital": "M",
+   "orders": 1,
+   "lifetime_spend_index": 43.0,
+   "products_bought": [
+    "Focus+ Capsules 150mg"
+   ],
+   "ever_subscribed": false,
+   "tiktok_orders": 0,
+   "first_order": "2025-09-14",
+   "days_since_last_order": 450,
+   "days_on_list": 450,
+   "emails_received_12mo": 2,
+   "emails_opened_12mo": 0,
+   "emails_clicked_12mo": 0,
+   "site_browsing_events": 0,
+   "interests": [
+    "dog_owner",
+    "cooking",
+    "home_improvement_interest",
+    "hunting"
+   ]
+  }
+ },
+ {
+  "agent_id": "B062",
+  "archetype_id": "A07",
+  "seed_lead_id": "L1598826",
+  "weight": 0.00998,
+  "profile": {
+   "age": null,
+   "gender": null,
+   "state": "Kentucky",
+   "income_band": null,
+   "home": null,
+   "kids": null,
+   "marital": null,
+   "orders": 1,
+   "lifetime_spend_index": 43.0,
+   "products_bought": [
+    "Focus+ Capsules 150mg"
+   ],
+   "ever_subscribed": false,
+   "tiktok_orders": 0,
+   "first_order": "2026-06-14",
+   "days_since_last_order": 177,
+   "days_on_list": 177,
+   "emails_received_12mo": 29,
+   "emails_opened_12mo": 2,
+   "emails_clicked_12mo": 0,
+   "site_browsing_events": 6,
+   "interests": []
+  }
+ },
+ {
+  "agent_id": "B063",
+  "archetype_id": "A07",
+  "seed_lead_id": "L1599341",
+  "weight": 0.00998,
+  "profile": {
+   "age": 67,
+   "gender": "F",
+   "state": "DC",
+   "income_band": "$101K - $250K",
+   "home": "Home Owner",
+   "kids": null,
+   "marital": "M",
+   "orders": 1,
+   "lifetime_spend_index": 64.0,
+   "products_bought": [
+    "Focus+ Capsules 150mg"
+   ],
+   "ever_subscribed": false,
+   "tiktok_orders": 0,
+   "first_order": "2025-10-13",
+   "days_since_last_order": 421,
+   "days_on_list": 421,
+   "emails_received_12mo": 90,
+   "emails_opened_12mo": 12,
+   "emails_clicked_12mo": 2,
+   "site_browsing_events": 0,
+   "interests": [
+    "hotel_luxury_propensity",
+    "air_travel_frequent_propensity",
+    "hotel_economy_propensity",
+    "vacation_beach_propensity"
+   ]
+  }
+ },
+ {
+  "agent_id": "B064",
+  "archetype_id": "A07",
+  "seed_lead_id": "L1595841",
+  "weight": 0.00998,
+  "profile": {
+   "age": 63,
+   "gender": "M",
+   "state": "NJ",
+   "income_band": "$101K - $250K",
+   "home": "Home Owner",
+   "kids": 0.0,
+   "marital": "S",
+   "orders": 1,
+   "lifetime_spend_index": 45.0,
+   "products_bought": [
+    "Focus+ Capsules 150mg"
+   ],
+   "ever_subscribed": false,
+   "tiktok_orders": 0,
+   "first_order": "2025-09-30",
+   "days_since_last_order": 434,
+   "days_on_list": 434,
+   "emails_received_12mo": 0,
+   "emails_opened_12mo": 0,
+   "emails_clicked_12mo": 0,
+   "site_browsing_events": 0,
+   "interests": [
+    "hotel_luxury_propensity",
+    "sports_general_interest_exp",
+    "air_travel_frequent_propensity",
+    "hotel_economy_propensity"
+   ]
+  }
+ },
+ {
+  "agent_id": "B065",
+  "archetype_id": "A07",
+  "seed_lead_id": "L1572479",
+  "weight": 0.00998,
+  "profile": {
+   "age": 75,
+   "gender": "M",
+   "state": "WI",
+   "income_band": "<$100K",
+   "home": "Renter",
+   "kids": null,
+   "marital": null,
+   "orders": 1,
+   "lifetime_spend_index": 110.0,
+   "products_bought": [
+    "Focus+ Capsules 150mg"
+   ],
+   "ever_subscribed": false,
+   "tiktok_orders": 0,
+   "first_order": "2026-02-08",
+   "days_since_last_order": 303,
+   "days_on_list": 303,
+   "emails_received_12mo": 60,
+   "emails_opened_12mo": 6,
+   "emails_clicked_12mo": 1,
+   "site_browsing_events": 49,
+   "interests": [
+    "golf_pga_enthusiast_propensity"
+   ]
+  }
+ },
+ {
+  "agent_id": "B066",
+  "archetype_id": "A07",
+  "seed_lead_id": "L1585399",
+  "weight": 0.00998,
+  "profile": {
+   "age": 63,
+   "gender": "F",
+   "state": "PA",
+   "income_band": "<$100K",
+   "home": "Home Owner",
+   "kids": null,
+   "marital": "M",
+   "orders": 1,
+   "lifetime_spend_index": 85.0,
+   "products_bought": [
+    "Focus + Restore Bundle"
+   ],
+   "ever_subscribed": false,
+   "tiktok_orders": 0,
+   "first_order": "2025-03-04",
+   "days_since_last_order": 644,
+   "days_on_list": 644,
+   "emails_received_12mo": 2,
+   "emails_opened_12mo": 0,
+   "emails_clicked_12mo": 0,
+   "site_browsing_events": 0,
+   "interests": [
+    "home_improvement_interest",
+    "outdoors",
+    "fitness",
+    "gardening"
+   ]
+  }
+ },
+ {
+  "agent_id": "B067",
+  "archetype_id": "A07",
+  "seed_lead_id": "L1578286",
+  "weight": 0.00998,
+  "profile": {
+   "age": 60,
+   "gender": "M",
+   "state": "MI",
+   "income_band": "<$100K",
+   "home": "Home Owner",
+   "kids": null,
+   "marital": "M",
+   "orders": 1,
+   "lifetime_spend_index": 47.0,
+   "products_bought": [
+    "Focus+ Capsules 150mg"
+   ],
+   "ever_subscribed": false,
+   "tiktok_orders": 0,
+   "first_order": "2025-12-19",
+   "days_since_last_order": 354,
+   "days_on_list": 354,
+   "emails_received_12mo": 27,
+   "emails_opened_12mo": 2,
+   "emails_clicked_12mo": 0,
+   "site_browsing_events": 11,
+   "interests": []
+  }
+ },
+ {
+  "agent_id": "B068",
+  "archetype_id": "A07",
+  "seed_lead_id": "L1562565",
+  "weight": 0.00998,
+  "profile": {
+   "age": null,
+   "gender": null,
+   "state": "Michigan",
+   "income_band": null,
+   "home": null,
+   "kids": null,
+   "marital": null,
+   "orders": 1,
+   "lifetime_spend_index": 47.0,
+   "products_bought": [
+    "Focus+ Capsules 150mg"
+   ],
+   "ever_subscribed": false,
+   "tiktok_orders": 0,
+   "first_order": "2025-09-14",
+   "days_since_last_order": 450,
+   "days_on_list": 478,
+   "emails_received_12mo": 105,
+   "emails_opened_12mo": 10,
+   "emails_clicked_12mo": 1,
+   "site_browsing_events": 0,
+   "interests": []
+  }
+ },
+ {
+  "agent_id": "B069",
+  "archetype_id": "A07",
+  "seed_lead_id": "L1562519",
+  "weight": 0.00998,
+  "profile": {
+   "age": 54,
+   "gender": "M",
+   "state": "CT",
+   "income_band": "<$100K",
+   "home": "Renter",
+   "kids": null,
+   "marital": "M",
+   "orders": 1,
+   "lifetime_spend_index": 41.0,
+   "products_bought": [
+    "Focus+ Capsules 150mg"
+   ],
+   "ever_subscribed": false,
+   "tiktok_orders": 0,
+   "first_order": "2025-06-08",
+   "days_since_last_order": 548,
+   "days_on_list": 548,
+   "emails_received_12mo": 1,
+   "emails_opened_12mo": 0,
+   "emails_clicked_12mo": 0,
+   "site_browsing_events": 0,
+   "interests": [
+    "pet_owner",
+    "cat_owner",
+    "vacation_frequent_propensity",
+    "charity_interest"
+   ]
+  }
+ },
+ {
+  "agent_id": "B070",
+  "archetype_id": "A07",
+  "seed_lead_id": "L1574668",
+  "weight": 0.00998,
+  "profile": {
+   "age": 70,
+   "gender": "M",
+   "state": "WA",
+   "income_band": "$251K - $500K",
+   "home": "Home Owner",
+   "kids": null,
+   "marital": "M",
+   "orders": 1,
+   "lifetime_spend_index": 78.0,
+   "products_bought": [
+    "Focus+ Capsules 150mg"
+   ],
+   "ever_subscribed": false,
+   "tiktok_orders": 0,
+   "first_order": "2025-09-25",
+   "days_since_last_order": 439,
+   "days_on_list": 439,
+   "emails_received_12mo": 3,
+   "emails_opened_12mo": 0,
+   "emails_clicked_12mo": 0,
+   "site_browsing_events": 0,
+   "interests": [
+    "hotel_luxury_propensity",
+    "sports_general_interest_exp",
+    "air_travel_frequent_propensity",
+    "vacation_beach_propensity"
+   ]
+  }
+ },
+ {
+  "agent_id": "B071",
+  "archetype_id": "A07",
+  "seed_lead_id": "L1573817",
+  "weight": 0.00998,
+  "profile": {
+   "age": null,
+   "gender": null,
+   "state": "California",
+   "income_band": null,
+   "home": null,
+   "kids": null,
+   "marital": null,
+   "orders": 1,
+   "lifetime_spend_index": 48.0,
+   "products_bought": [
+    "Focus+ Capsules 150mg"
+   ],
+   "ever_subscribed": false,
+   "tiktok_orders": 0,
+   "first_order": "2026-01-27",
+   "days_since_last_order": 315,
+   "days_on_list": 315,
+   "emails_received_12mo": 93,
+   "emails_opened_12mo": 16,
+   "emails_clicked_12mo": 1,
+   "site_browsing_events": 12,
+   "interests": []
+  }
+ },
+ {
+  "agent_id": "B072",
+  "archetype_id": "A07",
+  "seed_lead_id": "L1593830",
+  "weight": 0.00998,
+  "profile": {
+   "age": null,
+   "gender": null,
+   "state": "Texas",
+   "income_band": null,
+   "home": null,
+   "kids": null,
+   "marital": null,
+   "orders": 1,
+   "lifetime_spend_index": 72.0,
+   "products_bought": [
+    "Focus+ Capsules 150mg"
+   ],
+   "ever_subscribed": false,
+   "tiktok_orders": 0,
+   "first_order": "2025-12-18",
+   "days_since_last_order": 355,
+   "days_on_list": 355,
+   "emails_received_12mo": 31,
+   "emails_opened_12mo": 6,
+   "emails_clicked_12mo": 0,
+   "site_browsing_events": 5,
+   "interests": []
+  }
+ },
+ {
+  "agent_id": "B073",
+  "archetype_id": "A07",
+  "seed_lead_id": "L1605693",
+  "weight": 0.00998,
+  "profile": {
+   "age": 61,
+   "gender": "M",
+   "state": "NY",
+   "income_band": "$101K - $250K",
+   "home": "Home Owner",
+   "kids": 2.0,
+   "marital": "M",
+   "orders": 1,
+   "lifetime_spend_index": 145.0,
+   "products_bought": [
+    "Focus+ Capsules 150mg"
+   ],
+   "ever_subscribed": false,
+   "tiktok_orders": 0,
+   "first_order": "2025-09-05",
+   "days_since_last_order": 459,
+   "days_on_list": 459,
+   "emails_received_12mo": 106,
+   "emails_opened_12mo": 14,
+   "emails_clicked_12mo": 4,
+   "site_browsing_events": 0,
+   "interests": [
+    "travel_foreign",
+    "dog_owner",
+    "pet_owner",
+    "home_improvement_interest"
+   ]
+  }
+ },
+ {
+  "agent_id": "B074",
+  "archetype_id": "A07",
+  "seed_lead_id": "L1582249",
+  "weight": 0.00998,
+  "profile": {
+   "age": 61,
+   "gender": "M",
+   "state": "FL",
+   "income_band": "$101K - $250K",
+   "home": "Renter",
+   "kids": 0.0,
+   "marital": "M",
+   "orders": 1,
+   "lifetime_spend_index": 105.0,
+   "products_bought": [
+    "Focus+ Capsules 150mg"
+   ],
+   "ever_subscribed": false,
+   "tiktok_orders": 0,
+   "first_order": "2026-08-28",
+   "days_since_last_order": 102,
+   "days_on_list": 102,
+   "emails_received_12mo": 19,
+   "emails_opened_12mo": 0,
+   "emails_clicked_12mo": 0,
+   "site_browsing_events": 7,
+   "interests": [
+    "dog_owner",
+    "cat_owner",
+    "cruise_frequent_propensity",
+    "books"
+   ]
+  }
+ },
+ {
+  "agent_id": "B075",
+  "archetype_id": "A07",
+  "seed_lead_id": "L1604893",
+  "weight": 0.00998,
+  "profile": {
+   "age": 49,
+   "gender": "F",
+   "state": "CA",
+   "income_band": "$101K - $250K",
+   "home": "Home Owner",
+   "kids": null,
+   "marital": "S",
+   "orders": 1,
+   "lifetime_spend_index": 46.0,
+   "products_bought": [
+    "Focus+ Capsules 150mg"
+   ],
+   "ever_subscribed": false,
+   "tiktok_orders": 0,
+   "first_order": "2026-01-07",
+   "days_since_last_order": 335,
+   "days_on_list": 335,
+   "emails_received_12mo": 10,
+   "emails_opened_12mo": 2,
+   "emails_clicked_12mo": 0,
+   "site_browsing_events": 10,
+   "interests": [
+    "hotel_luxury_propensity",
+    "sports_general_interest_exp",
+    "air_travel_frequent_propensity",
+    "hotel_economy_propensity"
+   ]
+  }
+ },
+ {
+  "agent_id": "B076",
+  "archetype_id": "A07",
+  "seed_lead_id": "L1607160",
+  "weight": 0.00998,
+  "profile": {
+   "age": 29,
+   "gender": "M",
+   "state": "TX",
+   "income_band": "<$100K",
+   "home": "Home Owner",
+   "kids": null,
+   "marital": null,
+   "orders": 1,
+   "lifetime_spend_index": 75.0,
+   "products_bought": [
+    "Focus + Restore Bundle"
+   ],
+   "ever_subscribed": false,
+   "tiktok_orders": 0,
+   "first_order": "2025-06-06",
+   "days_since_last_order": 550,
+   "days_on_list": 1148,
+   "emails_received_12mo": 22,
+   "emails_opened_12mo": 2,
+   "emails_clicked_12mo": 0,
+   "site_browsing_events": 0,
+   "interests": [
+    "sports_general_interest_exp",
+    "cooking",
+    "pet_owner",
+    "home_improvement_interest"
+   ]
+  }
+ },
+ {
+  "agent_id": "B077",
+  "archetype_id": "A07",
+  "seed_lead_id": "L1605635",
+  "weight": 0.00998,
+  "profile": {
+   "age": 78,
+   "gender": "F",
+   "state": "ID",
+   "income_band": "<$100K",
+   "home": "Home Owner",
+   "kids": 0.0,
+   "marital": "M",
+   "orders": 1,
+   "lifetime_spend_index": 47.0,
+   "products_bought": [
+    "Focus+ Capsules 150mg"
+   ],
+   "ever_subscribed": false,
+   "tiktok_orders": 0,
+   "first_order": "2026-01-07",
+   "days_since_last_order": 335,
+   "days_on_list": 335,
+   "emails_received_12mo": 23,
+   "emails_opened_12mo": 2,
+   "emails_clicked_12mo": 1,
+   "site_browsing_events": 6,
+   "interests": [
+    "running",
+    "hotel_luxury_propensity",
+    "sports_general_interest_exp",
+    "catalog_affinity"
+   ]
+  }
+ },
+ {
+  "agent_id": "B078",
+  "archetype_id": "A07",
+  "seed_lead_id": "L1578601",
+  "weight": 0.00998,
+  "profile": {
+   "age": null,
+   "gender": null,
+   "state": "Missouri",
+   "income_band": null,
+   "home": null,
+   "kids": null,
+   "marital": null,
+   "orders": 1,
+   "lifetime_spend_index": 64.0,
+   "products_bought": [
+    "Focus+ Capsules 150mg"
+   ],
+   "ever_subscribed": false,
+   "tiktok_orders": 0,
+   "first_order": "2025-08-16",
+   "days_since_last_order": 479,
+   "days_on_list": 479,
+   "emails_received_12mo": 0,
+   "emails_opened_12mo": 0,
+   "emails_clicked_12mo": 0,
+   "site_browsing_events": 0,
+   "interests": []
+  }
+ },
+ {
+  "agent_id": "B079",
+  "archetype_id": "A07",
+  "seed_lead_id": "L1572170",
+  "weight": 0.00998,
+  "profile": {
+   "age": null,
+   "gender": null,
+   "state": "Arizona",
+   "income_band": null,
+   "home": null,
+   "kids": null,
+   "marital": null,
+   "orders": 1,
+   "lifetime_spend_index": 33.0,
+   "products_bought": [
+    "Focus+ Capsules 150mg"
+   ],
+   "ever_subscribed": false,
+   "tiktok_orders": 0,
+   "first_order": "2025-02-20",
+   "days_since_last_order": 656,
+   "days_on_list": 656,
+   "emails_received_12mo": 28,
+   "emails_opened_12mo": 1,
+   "emails_clicked_12mo": 0,
+   "site_browsing_events": 0,
+   "interests": []
+  }
+ },
+ {
+  "agent_id": "B080",
+  "archetype_id": "A07",
+  "seed_lead_id": "L1572491",
+  "weight": 0.00998,
+  "profile": {
+   "age": null,
+   "gender": null,
+   "state": "Virginia",
+   "income_band": null,
+   "home": null,
+   "kids": null,
+   "marital": null,
+   "orders": 1,
+   "lifetime_spend_index": 45.0,
+   "products_bought": [
+    "Focus+ Capsules 150mg"
+   ],
+   "ever_subscribed": false,
+   "tiktok_orders": 0,
+   "first_order": "2025-02-24",
+   "days_since_last_order": 652,
+   "days_on_list": 652,
+   "emails_received_12mo": 1,
+   "emails_opened_12mo": 0,
+   "emails_clicked_12mo": 0,
+   "site_browsing_events": 0,
+   "interests": []
+  }
+ },
+ {
+  "agent_id": "B081",
+  "archetype_id": "A07",
+  "seed_lead_id": "L1571125",
+  "weight": 0.00998,
+  "profile": {
+   "age": 26,
+   "gender": "F",
+   "state": "IL",
+   "income_band": "<$100K",
+   "home": "Renter",
+   "kids": null,
+   "marital": null,
+   "orders": 1,
+   "lifetime_spend_index": 85.0,
+   "products_bought": [
+    "Focus + Restore Bundle"
+   ],
+   "ever_subscribed": false,
+   "tiktok_orders": 0,
+   "first_order": "2025-01-05",
+   "days_since_last_order": 702,
+   "days_on_list": 724,
+   "emails_received_12mo": 103,
+   "emails_opened_12mo": 9,
+   "emails_clicked_12mo": 0,
+   "site_browsing_events": 0,
+   "interests": [
+    "car_rental_frequent_propensity",
+    "soccer_playing_propensity"
+   ]
+  }
+ },
+ {
+  "agent_id": "B082",
+  "archetype_id": "A07",
+  "seed_lead_id": "L1571435",
+  "weight": 0.00998,
+  "profile": {
+   "age": 74,
+   "gender": "M",
+   "state": "CA",
+   "income_band": "$251K - $500K",
+   "home": "Home Owner",
+   "kids": 0.0,
+   "marital": null,
+   "orders": 1,
+   "lifetime_spend_index": 58.0,
+   "products_bought": [
+    "Northwind Restore Balm"
+   ],
+   "ever_subscribed": false,
+   "tiktok_orders": 0,
+   "first_order": "2025-07-02",
+   "days_since_last_order": 524,
+   "days_on_list": 524,
+   "emails_received_12mo": 2,
+   "emails_opened_12mo": 0,
+   "emails_clicked_12mo": 0,
+   "site_browsing_events": 0,
+   "interests": [
+    "running",
+    "travel_rv_affinity",
+    "travel_general_affinity",
+    "outdoors"
+   ]
+  }
+ },
+ {
+  "agent_id": "B083",
+  "archetype_id": "A07",
+  "seed_lead_id": "L1590567",
+  "weight": 0.00998,
+  "profile": {
+   "age": 51,
+   "gender": "F",
+   "state": "NC",
+   "income_band": "<$100K",
+   "home": "Renter",
+   "kids": null,
+   "marital": null,
+   "orders": 1,
+   "lifetime_spend_index": 69.0,
+   "products_bought": [
+    "Focus+ Capsules 150mg"
+   ],
+   "ever_subscribed": false,
+   "tiktok_orders": 0,
+   "first_order": "2025-11-09",
+   "days_since_last_order": 394,
+   "days_on_list": 400,
+   "emails_received_12mo": 11,
+   "emails_opened_12mo": 1,
+   "emails_clicked_12mo": 0,
+   "site_browsing_events": 0,
+   "interests": [
+    "sports_general_interest_exp",
+    "camping_hiking",
+    "fitness",
+    "golf_interest"
+   ]
+  }
+ },
+ {
+  "agent_id": "B084",
+  "archetype_id": "A07",
+  "seed_lead_id": "L1603201",
+  "weight": 0.00998,
+  "profile": {
+   "age": 53,
+   "gender": "M",
+   "state": "NV",
+   "income_band": "<$100K",
+   "home": "Renter",
+   "kids": null,
+   "marital": "S",
+   "orders": 1,
+   "lifetime_spend_index": 44.0,
+   "products_bought": [
+    "Focus+ Capsules 150mg"
+   ],
+   "ever_subscribed": false,
+   "tiktok_orders": 0,
+   "first_order": "2026-04-21",
+   "days_since_last_order": 231,
+   "days_on_list": 263,
+   "emails_received_12mo": 36,
+   "emails_opened_12mo": 4,
+   "emails_clicked_12mo": 1,
+   "site_browsing_events": 23,
+   "interests": [
+    "cat_affinity",
+    "sports_general_interest_exp",
+    "dog_owner",
+    "cooking"
+   ]
+  }
+ },
+ {
+  "agent_id": "B085",
+  "archetype_id": "A07",
+  "seed_lead_id": "L1600363",
+  "weight": 0.00998,
+  "profile": {
+   "age": null,
+   "gender": null,
+   "state": "Virginia",
+   "income_band": null,
+   "home": null,
+   "kids": null,
+   "marital": null,
+   "orders": 1,
+   "lifetime_spend_index": 41.0,
+   "products_bought": [
+    "Focus+ Capsules 150mg"
+   ],
+   "ever_subscribed": false,
+   "tiktok_orders": 0,
+   "first_order": "2026-01-17",
+   "days_since_last_order": 325,
+   "days_on_list": 370,
+   "emails_received_12mo": 125,
+   "emails_opened_12mo": 11,
+   "emails_clicked_12mo": 3,
+   "site_browsing_events": 17,
+   "interests": []
+  }
+ },
+ {
+  "agent_id": "B086",
+  "archetype_id": "A07",
+  "seed_lead_id": "L1583734",
+  "weight": 0.00998,
+  "profile": {
+   "age": 43,
+   "gender": "M",
+   "state": "CA",
+   "income_band": "$501K - $1M",
+   "home": "Home Owner",
+   "kids": 1.0,
+   "marital": "M",
+   "orders": 1,
+   "lifetime_spend_index": 44.0,
+   "products_bought": [
+    "Focus+ Capsules 150mg"
+   ],
+   "ever_subscribed": false,
+   "tiktok_orders": 0,
+   "first_order": "2025-02-27",
+   "days_since_last_order": 649,
+   "days_on_list": 649,
+   "emails_received_12mo": 1,
+   "emails_opened_12mo": 0,
+   "emails_clicked_12mo": 0,
+   "site_browsing_events": 0,
+   "interests": [
+    "home_improvement_interest",
+    "camping_hiking",
+    "outdoors",
+    "fitness"
+   ]
+  }
+ },
+ {
+  "agent_id": "B087",
+  "archetype_id": "A07",
+  "seed_lead_id": "L1592071",
+  "weight": 0.00998,
+  "profile": {
+   "age": 49,
+   "gender": "M",
+   "state": "NY",
+   "income_band": "$101K - $250K",
+   "home": "Home Owner",
+   "kids": 1.0,
+   "marital": "S",
+   "orders": 1,
+   "lifetime_spend_index": 41.0,
+   "products_bought": [
+    "Focus+ Capsules 150mg"
+   ],
+   "ever_subscribed": false,
+   "tiktok_orders": 0,
+   "first_order": "2025-11-24",
+   "days_since_last_order": 379,
+   "days_on_list": 379,
+   "emails_received_12mo": 19,
+   "emails_opened_12mo": 3,
+   "emails_clicked_12mo": 0,
+   "site_browsing_events": 3,
+   "interests": [
+    "hotel_luxury_propensity",
+    "sports_general_interest_exp",
+    "cooking",
+    "home_improvement_interest"
+   ]
+  }
+ },
+ {
+  "agent_id": "B088",
+  "archetype_id": "A07",
+  "seed_lead_id": "L1598528",
+  "weight": 0.00998,
+  "profile": {
+   "age": null,
+   "gender": null,
+   "state": "Michigan",
+   "income_band": null,
+   "home": null,
+   "kids": null,
+   "marital": null,
+   "orders": 1,
+   "lifetime_spend_index": 37.0,
+   "products_bought": [
+    "Focus+ Capsules 150mg"
+   ],
+   "ever_subscribed": false,
+   "tiktok_orders": 0,
+   "first_order": "2025-04-24",
+   "days_since_last_order": 593,
+   "days_on_list": 593,
+   "emails_received_12mo": 1,
+   "emails_opened_12mo": 0,
+   "emails_clicked_12mo": 0,
+   "site_browsing_events": 0,
+   "interests": []
+  }
+ },
+ {
+  "agent_id": "B089",
+  "archetype_id": "A07",
+  "seed_lead_id": "L1565073",
+  "weight": 0.00998,
+  "profile": {
+   "age": 48,
+   "gender": "F",
+   "state": "UT",
+   "income_band": "$101K - $250K",
+   "home": "Home Owner",
+   "kids": null,
+   "marital": "M",
+   "orders": 1,
+   "lifetime_spend_index": 43.0,
+   "products_bought": [
+    "Focus+ Capsules 150mg"
+   ],
+   "ever_subscribed": false,
+   "tiktok_orders": 0,
+   "first_order": "2025-12-22",
+   "days_since_last_order": 351,
+   "days_on_list": 351,
+   "emails_received_12mo": 21,
+   "emails_opened_12mo": 2,
+   "emails_clicked_12mo": 0,
+   "site_browsing_events": 7,
+   "interests": [
+    "sports_general_interest_exp",
+    "walking",
+    "camping_hiking",
+    "hunting"
+   ]
+  }
+ },
+ {
+  "agent_id": "B090",
+  "archetype_id": "A07",
+  "seed_lead_id": "L1592372",
+  "weight": 0.00998,
+  "profile": {
+   "age": 56,
+   "gender": "M",
+   "state": "TX",
+   "income_band": "$101K - $250K",
+   "home": "Home Owner",
+   "kids": null,
+   "marital": "M",
+   "orders": 1,
+   "lifetime_spend_index": 94.0,
+   "products_bought": [
+    "Focus+ Capsules 150mg"
+   ],
+   "ever_subscribed": false,
+   "tiktok_orders": 0,
+   "first_order": "2026-05-23",
+   "days_since_last_order": 199,
+   "days_on_list": 199,
+   "emails_received_12mo": 43,
+   "emails_opened_12mo": 2,
+   "emails_clicked_12mo": 0,
+   "site_browsing_events": 6,
+   "interests": [
+    "hotel_luxury_propensity",
+    "hotel_economy_propensity",
+    "cruise_highend_propensity",
+    "air_travel_highend_propensity"
+   ]
+  }
+ },
+ {
+  "agent_id": "B091",
+  "archetype_id": "A07",
+  "seed_lead_id": "L1603514",
+  "weight": 0.00998,
+  "profile": {
+   "age": 39,
+   "gender": "M",
+   "state": "MS",
+   "income_band": "<$100K",
+   "home": null,
+   "kids": null,
+   "marital": "S",
+   "orders": 1,
+   "lifetime_spend_index": 45.0,
+   "products_bought": [
+    "Focus+ Capsules 150mg"
+   ],
+   "ever_subscribed": false,
+   "tiktok_orders": 0,
+   "first_order": "2025-10-15",
+   "days_since_last_order": 419,
+   "days_on_list": 419,
+   "emails_received_12mo": 109,
+   "emails_opened_12mo": 11,
+   "emails_clicked_12mo": 1,
+   "site_browsing_events": 0,
+   "interests": []
+  }
+ },
+ {
+  "agent_id": "B092",
+  "archetype_id": "A07",
+  "seed_lead_id": "L1597639",
+  "weight": 0.00998,
+  "profile": {
+   "age": null,
+   "gender": null,
+   "state": "Colorado",
+   "income_band": null,
+   "home": null,
+   "kids": null,
+   "marital": null,
+   "orders": 1,
+   "lifetime_spend_index": 100.0,
+   "products_bought": [
+    "Focus+ Capsules 150mg"
+   ],
+   "ever_subscribed": false,
+   "tiktok_orders": 0,
+   "first_order": "2026-02-16",
+   "days_since_last_order": 295,
+   "days_on_list": 295,
+   "emails_received_12mo": 19,
+   "emails_opened_12mo": 3,
+   "emails_clicked_12mo": 0,
+   "site_browsing_events": 9,
+   "interests": []
+  }
+ },
+ {
+  "agent_id": "B093",
+  "archetype_id": "A07",
+  "seed_lead_id": "L1596173",
+  "weight": 0.00998,
+  "profile": {
+   "age": 32,
+   "gender": "M",
+   "state": "LA",
+   "income_band": null,
+   "home": "Home Owner",
+   "kids": null,
+   "marital": null,
+   "orders": 1,
+   "lifetime_spend_index": 78.0,
+   "products_bought": [
+    "Focus+ Capsules 150mg"
+   ],
+   "ever_subscribed": false,
+   "tiktok_orders": 0,
+   "first_order": "2026-08-27",
+   "days_since_last_order": 103,
+   "days_on_list": 103,
+   "emails_received_12mo": 27,
+   "emails_opened_12mo": 4,
+   "emails_clicked_12mo": 0,
+   "site_browsing_events": 22,
+   "interests": [
+    "education_seekers_affinity"
+   ]
+  }
+ },
+ {
+  "agent_id": "B094",
+  "archetype_id": "A07",
+  "seed_lead_id": "L1583686",
+  "weight": 0.00998,
+  "profile": {
+   "age": 29,
+   "gender": "M",
+   "state": "CA",
+   "income_band": "<$100K",
+   "home": "Home Owner",
+   "kids": null,
+   "marital": "M",
+   "orders": 1,
+   "lifetime_spend_index": 40.0,
+   "products_bought": [
+    "Focus+ Capsules 150mg"
+   ],
+   "ever_subscribed": false,
+   "tiktok_orders": 0,
+   "first_order": "2026-05-24",
+   "days_since_last_order": 198,
+   "days_on_list": 198,
+   "emails_received_12mo": 53,
+   "emails_opened_12mo": 5,
+   "emails_clicked_12mo": 2,
+   "site_browsing_events": 12,
+   "interests": [
+    "dog_owner",
+    "cosmetics",
+    "health_beauty_products",
+    "family_affinity"
+   ]
+  }
+ },
+ {
+  "agent_id": "B095",
+  "archetype_id": "A07",
+  "seed_lead_id": "L1570097",
+  "weight": 0.00998,
+  "profile": {
+   "age": 49,
+   "gender": "F",
+   "state": "NY",
+   "income_band": "$101K - $250K",
+   "home": "Renter",
+   "kids": null,
+   "marital": "M",
+   "orders": 1,
+   "lifetime_spend_index": 71.0,
+   "products_bought": [
+    "Focus+ Capsules 150mg"
+   ],
+   "ever_subscribed": false,
+   "tiktok_orders": 0,
+   "first_order": "2026-02-25",
+   "days_since_last_order": 286,
+   "days_on_list": 310,
+   "emails_received_12mo": 51,
+   "emails_opened_12mo": 8,
+   "emails_clicked_12mo": 1,
+   "site_browsing_events": 56,
+   "interests": [
+    "canoeing_kayaking_propensity",
+    "boating",
+    "business_traveler_frequent_propensity"
+   ]
+  }
+ },
+ {
+  "agent_id": "B096",
+  "archetype_id": "A07",
+  "seed_lead_id": "L1598006",
+  "weight": 0.00998,
+  "profile": {
+   "age": 64,
+   "gender": "M",
+   "state": "TX",
+   "income_band": "$101K - $250K",
+   "home": null,
+   "kids": null,
+   "marital": "M",
+   "orders": 1,
+   "lifetime_spend_index": 137.0,
+   "products_bought": [
+    "Focus+ Capsules 150mg"
+   ],
+   "ever_subscribed": false,
+   "tiktok_orders": 0,
+   "first_order": "2025-09-15",
+   "days_since_last_order": 449,
+   "days_on_list": 449,
+   "emails_received_12mo": 108,
+   "emails_opened_12mo": 9,
+   "emails_clicked_12mo": 1,
+   "site_browsing_events": 0,
+   "interests": [
+    "hotel_luxury_propensity",
+    "air_travel_frequent_propensity",
+    "hotel_economy_propensity",
+    "fitness"
+   ]
+  }
+ },
+ {
+  "agent_id": "B097",
+  "archetype_id": "A07",
+  "seed_lead_id": "L1577288",
+  "weight": 0.00998,
+  "profile": {
+   "age": 60,
+   "gender": "M",
+   "state": "OH",
+   "income_band": "<$100K",
+   "home": "Home Owner",
+   "kids": null,
+   "marital": "M",
+   "orders": 1,
+   "lifetime_spend_index": 188.0,
+   "products_bought": [
+    "Focus+ Capsules 150mg"
+   ],
+   "ever_subscribed": false,
+   "tiktok_orders": 0,
+   "first_order": "2025-11-02",
+   "days_since_last_order": 401,
+   "days_on_list": 442,
+   "emails_received_12mo": 114,
+   "emails_opened_12mo": 12,
+   "emails_clicked_12mo": 0,
+   "site_browsing_events": 0,
+   "interests": [
+    "walking",
+    "cooking",
+    "home_improvement_interest",
+    "cosmetics"
+   ]
+  }
+ },
+ {
+  "agent_id": "B098",
+  "archetype_id": "A07",
+  "seed_lead_id": "L1598642",
+  "weight": 0.00998,
+  "profile": {
+   "age": 44,
+   "gender": "M",
+   "state": "WI",
+   "income_band": "$101K - $250K",
+   "home": "Home Owner",
+   "kids": 3.0,
+   "marital": "M",
+   "orders": 1,
+   "lifetime_spend_index": 48.0,
+   "products_bought": [
+    "Focus+ Capsules 150mg"
+   ],
+   "ever_subscribed": false,
+   "tiktok_orders": 0,
+   "first_order": "2026-04-04",
+   "days_since_last_order": 248,
+   "days_on_list": 248,
+   "emails_received_12mo": 48,
+   "emails_opened_12mo": 7,
+   "emails_clicked_12mo": 0,
+   "site_browsing_events": 2,
+   "interests": [
+    "running",
+    "hotel_luxury_propensity",
+    "sports_general_interest_exp",
+    "travel_foreign"
+   ]
+  }
+ },
+ {
+  "agent_id": "B099",
+  "archetype_id": "A07",
+  "seed_lead_id": "L1606341",
+  "weight": 0.00998,
+  "profile": {
+   "age": 57,
+   "gender": null,
+   "state": "SC",
+   "income_band": "$101K - $250K",
+   "home": "Home Owner",
+   "kids": 2.0,
+   "marital": "M",
+   "orders": 1,
+   "lifetime_spend_index": 65.0,
+   "products_bought": [
+    "Focus+ Capsules 150mg"
+   ],
+   "ever_subscribed": false,
+   "tiktok_orders": 0,
+   "first_order": "2025-04-03",
+   "days_since_last_order": 614,
+   "days_on_list": 614,
+   "emails_received_12mo": 1,
+   "emails_opened_12mo": 0,
+   "emails_clicked_12mo": 0,
+   "site_browsing_events": 0,
+   "interests": [
+    "hotel_luxury_propensity",
+    "sports_general_interest_exp",
+    "dog_owner",
+    "pet_owner"
+   ]
+  }
+ },
+ {
+  "agent_id": "B100",
+  "archetype_id": "A07",
+  "seed_lead_id": "L1580014",
+  "weight": 0.00998,
+  "profile": {
+   "age": 44,
+   "gender": "M",
+   "state": "FL",
+   "income_band": "<$100K",
+   "home": "Home Owner",
+   "kids": 2.0,
+   "marital": "M",
+   "orders": 1,
+   "lifetime_spend_index": 41.0,
+   "products_bought": [
+    "Focus+ Capsules 150mg"
+   ],
+   "ever_subscribed": false,
+   "tiktok_orders": 0,
+   "first_order": "2025-12-02",
+   "days_since_last_order": 371,
+   "days_on_list": 371,
+   "emails_received_12mo": 38,
+   "emails_opened_12mo": 4,
+   "emails_clicked_12mo": 1,
+   "site_browsing_events": 13,
+   "interests": [
+    "hotel_luxury_propensity",
+    "hotel_economy_propensity",
+    "vacation_frequent_propensity",
+    "hotel_frequent_propensity"
+   ]
+  }
+ }
+]

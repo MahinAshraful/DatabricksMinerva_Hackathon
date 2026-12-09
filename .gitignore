@@ -1,0 +1,9 @@
+# Minerva dataset and organizer slides (not ours to redistribute)
+data/
+*.pdf
+*.code-workspace
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.databricks/
